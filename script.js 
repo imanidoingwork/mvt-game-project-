@@ -1,0 +1,11 @@
+// FUNCTION:
+// Runs when the player selects a new bank station from the dropdown.
+function changeStation() {
+  // VARIABLE:
+  // Gets the selected station name from the dropdown menu.
+  let selectedStation = document.getElementById("stationSelect").value;
+
+  // OUTPUT:
+  // Updates the text on the map to show Lucia's current station.
+  document.getElementById("currentStationDisplay").textContent = selectedStation;
+}

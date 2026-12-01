@@ -33,4 +33,18 @@
 
   <!-- Future features (Bank Floor Map and Crosshair) will be added below -->
 </body>
-</html>
+</html><!-- Top-right Bank Floor Map box -->
+  <section id="bankMap">
+    <h2>Bank Floor Map</h2>
+    <label for="stationSelect">Current Station:</label>
+
+    <!-- Dropdown menu to pick Lucia's workstation -->
+    <select id="stationSelect" onchange="changeStation()">
+      <option value="Teller Window">Teller Window</option>
+      <option value="Loan Desk">Loan Desk</option>
+      <option value="Main Vault">Main Vault</option>
+    </select>
+
+    <!-- Shows which station Lucia is currently working at -->
+    <p>Location: <strong id="currentStationDisplay">Teller Window</strong></p>
+  </section>

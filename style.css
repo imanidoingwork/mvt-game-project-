@@ -17,4 +17,25 @@ body {
 #stats {
   display: flex;
   gap: 20px;
+}/* Positions the Bank Floor Map in the top-right corner */
+#bankMap {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #1e1e1e;
+  border: 2px solid #444;
+  border-radius: 8px;
+  padding: 12px;
+  width: 220px;
+}
+
+/* Styles the dropdown menu */
+#stationSelect {
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px;
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border: 1px solid #666;
+  border-radius: 4px;
 }
