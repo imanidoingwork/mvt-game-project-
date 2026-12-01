@@ -1,0 +1,20 @@
+/* Basic dark theme styling for the game screen */
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Styles the top HUD bar */
+#hud {
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+/* Places Lucia's stats side by side */
+#stats {
+  display: flex;
+  gap: 20px;
+}
