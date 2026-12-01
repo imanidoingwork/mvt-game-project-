@@ -20,4 +20,19 @@
 <body>
   <!-- Application features will be added here -->
 </body>
-</html>
+</html><!-- Top HUD showing game title and current Resilience Level -->
+  <header id="hud">
+    <h1>Low Town Reckless</h1>
+    <p>Resilience Level: <span id="resilienceLevel">1</span> / 5</p>
+  </header>
+
+  <!-- Hidden Win Screen shown when player reaches Resilience Level 5 -->
+  <div id="winScreen" class="hidden">
+    <h2>You Won!</h2>
+    <p>You reached Resilience Level 5 and mastered chill town communication!</p>
+    <button onclick="resetGame()">Play Again</button>
+  </div><!-- Instructions for moving around Low Town Reckless -->
+  <p id="controlsHint">Use Arrow Keys or WASD to walk around town!</p>
+
+  <!-- 2D Canvas where the town and mew-faced stick figures are drawn -->
+  <canvas id="townCanvas" width="700" height="420"></canvas>
