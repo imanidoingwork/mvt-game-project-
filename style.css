@@ -14,20 +14,12 @@ body {
   border-bottom: 3px solid #2d6a4f;
 }
 
-/* Hides elements like the Win Screen until needed */
+/* Hides elements like the Win Screen and Dialogue Box until needed */
 .hidden {
   display: none;
 }
 
-/* Styles the Win Screen pop-up */
-#winScreen {
-  background-color: #ffffff;
-  border: 3px solid #2d6a4f;
-  border-radius: 10px;
-  padding: 25px;
-  max-width: 400px;
-  margin: 40px auto;
-}/* Styles the movement instructions */
+/* Styles the movement instructions */
 #controlsHint {
   margin: 10px 0 6px 0;
   font-weight: bold;
@@ -40,7 +32,9 @@ body {
   border-radius: 10px;
   display: block;
   margin: 0 auto;
-}/* Styles the townsperson conversation box */
+}
+
+/* Styles the townsperson conversation box */
 #dialogueBox {
   background-color: #ffffff;
   border: 3px solid #2d6a4f;
@@ -64,4 +58,14 @@ body {
 
 #dialogueChoices button:hover {
   background-color: #2d6a4f;
+}
+
+/* Styles the Win Screen pop-up */
+#winScreen {
+  background-color: #ffffff;
+  border: 3px solid #2d6a4f;
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 400px;
+  margin: 40px auto;
 }
