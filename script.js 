@@ -29,13 +29,15 @@ function resetGame() {
   resilience = 1;
   document.getElementById("resilienceLevel").textContent = resilience;
   document.getElementById("winScreen").classList.add("hidden");
-}// VARIABLES:
+}
+
+// VARIABLES:
 // Connects to the HTML canvas so JavaScript can draw the town and characters.
 const canvas = document.getElementById("townCanvas");
 const ctx = canvas.getContext("2d");
 
 // OBJECT:
-// Stores the player's position, size, and walking speed.
+// Stores the player's position and walking speed.
 const player = {
   x: 350,
   y: 210,
@@ -97,46 +99,4 @@ function drawMewStickFigure(x, y, label) {
   ctx.fillStyle = "#1b4332";
   ctx.font = "bold 13px Arial";
   ctx.textAlign = "center";
-  ctx.fillText(label, x, y - 22);
-}
-
-// FUNCTION:
-// Clears and redraws the chill town background and the player.
-function drawTown() {
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-  // Draw chill town walking path
-  ctx.fillStyle = "#e9edc9";
-  ctx.fillRect(0, 185, canvas.width, 65);
-  ctx.fillRect(315, 0, 70, canvas.height);
-
-  // Draw the player's mew-faced stick figure
-  drawMewStickFigure(player.x, player.y, "You");
-}
-
-// EVENT LISTENER:
-// Moves the player when Arrow Keys or WASD are pressed.
-document.addEventListener("keydown", function (event) {
-  let key = event.key.toLowerCase();
-
-  if (key === "arrowup" || key === "w") {
-    player.y -= player.speed;
-  } else if (key === "arrowdown" || key === "s") {
-    player.y += player.speed;
-  } else if (key === "arrowleft" || key === "a") {
-    player.x -= player.speed;
-  } else if (key === "arrowright" || key === "d") {
-    player.x += player.speed;
-  }
-
-  // Keep the player inside the town canvas borders
-  if (player.x < 25) player.x = 25;
-  if (player.x > canvas.width - 25) player.x = canvas.width - 25;
-  if (player.y < 35) player.y = 35;
-  if (player.y > canvas.height - 75) player.y = canvas.height - 75;
-
-  drawTown();
-});
-
-// Draw the town and player as soon as the page loads
-drawTown();
+  ctx.fillText(label, x,
