@@ -7,7 +7,7 @@ body {
   text-align: center;
 }
 
-/* Styles the top Resilience Level bar */
+/* Styles the top Resilience Level & Job bar */
 #hud {
   background-color: #95d5b2;
   padding: 15px;
@@ -25,7 +25,7 @@ body {
   font-weight: bold;
 }
 
-/* Styles the 2D chill town game canvas */
+/* Styles the expanded 2D chill town game canvas */
 #townCanvas {
   background-color: #b7e4c7;
   border: 4px solid #2d6a4f;
@@ -34,13 +34,13 @@ body {
   margin: 0 auto;
 }
 
-/* Styles the townsperson conversation box */
+/* Styles the townsperson conversation, job, & sports box */
 #dialogueBox {
   background-color: #ffffff;
   border: 3px solid #2d6a4f;
   border-radius: 10px;
   padding: 15px;
-  max-width: 520px;
+  max-width: 540px;
   margin: 15px auto;
 }
 
@@ -58,6 +58,36 @@ body {
 
 #dialogueChoices button:hover {
   background-color: #2d6a4f;
+}
+
+/* Styles the visual sports & jobs mini-game container */
+#sportGameArea {
+  margin: 10px auto;
+}
+
+/* Styles the animated sports & jobs action canvas */
+#sportCanvas {
+  background-color: #d8f3dc;
+  border: 3px solid #1b4332;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+/* Styles the mini-game action button */
+#sportActionBtn {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#sportActionBtn:hover {
+  background-color: #1b4332;
 }
 
 /* Styles the Win Screen pop-up */

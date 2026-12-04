@@ -18,30 +18,42 @@
 </head>
 
 <body>
-  <!-- Top HUD showing game title and current Resilience Level -->
+  <!-- Top HUD showing game title, current Job Title, and Resilience Level -->
   <header id="hud">
     <h1>Low Town Reckless</h1>
-    <p>Resilience Level: <span id="resilienceLevel">1</span> / 5</p>
+    <p>
+      Resilience Level: <span id="resilienceLevel">1</span> / 53
+      &nbsp;|&nbsp;
+      Current Job: <span id="currentJob">Town Explorer</span>
+    </p>
   </header>
 
   <!-- Instructions for moving around Low Town Reckless -->
-  <p id="controlsHint">Use Arrow Keys or WASD to walk around town!</p>
+  <p id="controlsHint">Use Arrow Keys or WASD to explore houses, sports, and jobs!</p>
 
-  <!-- 2D Canvas where the town and mew-faced stick figures are drawn -->
-  <canvas id="townCanvas" width="700" height="420"></canvas>
+  <!-- Expanded 2D Canvas where the town, houses, jobs, sports, and characters are drawn -->
+  <canvas id="townCanvas" width="900" height="520"></canvas>
 
-  <!-- Dialogue box shown when walking up to a townsperson -->
+  <!-- Dialogue & Visual Sports/Jobs Mini-Game box -->
   <div id="dialogueBox" class="hidden">
     <h3 id="npcName">Townsperson</h3>
     <p id="npcPrompt">...</p>
+
+    <!-- Visual Canvas Screen where you see your character playing Sports or working Jobs -->
+    <div id="sportGameArea" class="hidden">
+      <canvas id="sportCanvas" width="420" height="190"></canvas>
+      <br>
+      <button id="sportActionBtn" onclick="attemptSportPlay()">Swing Bat!</button>
+    </div>
+
     <div id="dialogueChoices"></div>
     <p id="dialogueFeedback"></p>
   </div>
 
-  <!-- Hidden Win Screen shown when player reaches Resilience Level 5 -->
+  <!-- Hidden Win Screen shown when player reaches Resilience Level 53 -->
   <div id="winScreen" class="hidden">
     <h2>You Won!</h2>
-    <p>You reached Resilience Level 5 and mastered chill town communication!</p>
+    <p>You reached Resilience Level 53 and mastered chill town communication!</p>
     <button onclick="resetGame()">Play Again</button>
   </div>
 </body>
